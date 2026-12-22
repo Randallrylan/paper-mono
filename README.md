@@ -41,3 +41,10 @@ paper-mono follows standard code style conventions:
 # Static analysis
 ./mvnw checkstyle:check pmd:check spotbugs:check
 ```
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
